@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container": "#eeeef0",
+                        "on-surface": "#1a1c1d",
+                        "outline": "#8e6f77",
+                        "secondary-fixed-dim": "#bfc5e4",
+                        "on-surface-variant": "#5a4047",
+                        "error": "#ba1a1a",
+                        "on-secondary-container": "#5b617d",
+                        "surface-dim": "#d9dadc",
+                        "tertiary-container": "#747474",
+                        "inverse-primary": "#ffb1c7",
+                        "on-background": "#1a1c1d",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-fixed-variant": "#3f465f",
+                        "on-error-container": "#93000a",
+                        "surface-tint": "#ba0060",
+                        "primary-fixed": "#ffd9e2",
+                        "tertiary-fixed-dim": "#c7c6c6",
+                        "background": "#f9f9fb",
+                        "on-primary-fixed": "#3f001c",
+                        "on-error": "#ffffff",
+                        "on-primary-fixed-variant": "#8e0048",
+                        "surface-container-high": "#e8e8ea",
+                        "secondary-fixed": "#dce1ff",
+                        "inverse-on-surface": "#f0f0f2",
+                        "primary-container": "#e21b79",
+                        "on-secondary-fixed": "#141a32",
+                        "inverse-surface": "#2f3132",
+                        "surface-container-highest": "#e2e2e4",
+                        "on-tertiary-fixed-variant": "#464747",
+                        "surface-bright": "#f9f9fb",
+                        "on-tertiary-container": "#fefcfc",
+                        "surface": "#f9f9fb",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-container": "#d8defe",
+                        "on-primary-container": "#ffffff",
+                        "on-tertiary-fixed": "#1b1c1c",
+                        "tertiary": "#5c5c5c",
+                        "primary-fixed-dim": "#ffb1c7",
+                        "tertiary-fixed": "#e4e2e2",
+                        "on-primary": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "surface-variant": "#e2e2e4",
+                        "secondary": "#575d78",
+                        "outline-variant": "#e2bdc6",
+                        "primary": "#b90060",
+                        "error-container": "#ffdad6",
+                        "surface-container-low": "#f3f3f5"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "gutter": "32px",
+                        "margin": "48px",
+                        "stack-md": "24px",
+                        "container-max": "1280px",
+                        "stack-lg": "64px",
+                        "unit": "4px",
+                        "stack-sm": "8px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Manrope"],
+                        "headline-lg": ["Manrope"],
+                        "headline-md": ["Manrope"],
+                        "body-lg": ["Manrope"],
+                        "display-xl": ["Manrope"],
+                        "label-sm": ["Manrope"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "headline-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "display-xl": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "label-sm": ["14px", {"lineHeight": "20px", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Manrope', sans-serif;
+            background-color: #f9f9fb;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background">
+<!-- TopAppBar -->
+<header class="sticky top-0 z-50 bg-white dark:bg-slate-950 border-b border-slate-100 dark:border-slate-800 shadow-[0_4px_20px_rgba(26,35,126,0.04)]">
+<div class="flex justify-between items-center w-full px-6 py-4 max-w-7xl mx-auto">
+<div class="flex items-center gap-2 group cursor-pointer">
+<span class="material-symbols-outlined text-[#E21B79]" data-icon="location_on">location_on</span>
+<span class="font-label-sm text-on-surface">Bangalore</span>
+</div>
+<h1 class="text-2xl font-black text-[#1A237E] dark:text-white uppercase tracking-wider">Texture's</h1>
+<div class="flex items-center gap-4">
+<button class="p-2 hover:bg-slate-50 rounded-full transition-colors">
+<span class="material-symbols-outlined text-[#1A237E]" data-icon="search">search</span>
+</button>
+<button class="p-2 hover:bg-slate-50 rounded-full transition-colors relative">
+<span class="material-symbols-outlined text-[#1A237E]" data-icon="shopping_bag">shopping_bag</span>
+<span class="absolute top-1 right-1 w-2 h-2 bg-[#E21B79] rounded-full"></span>
+</button>
+</div>
+</div>
+</header>
+<main class="max-w-7xl mx-auto px-margin py-stack-lg space-y-stack-lg">
+<!-- Hero Carousel Section -->
+<section class="relative h-[600px] w-full overflow-hidden rounded-xl bg-surface-container-highest">
+<div class="absolute inset-0 bg-gradient-to-r from-black/40 to-transparent z-10"></div>
+<img alt="Luxury Curtains" class="absolute inset-0 w-full h-full object-cover" data-alt="Elegant floor-to-ceiling sheer linen curtains in a sun-drenched modern living room with oak wood floors and minimalist furniture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCSBzrwnUmDTGxiTzyqUB333eK5bmt0qdmXzhSS2iaSw0gaUpUiGQMlBh9l8SKleRHY_ECeQsTX_CCLi1-XD3FaeUPlYVYp3eqMn9VuFU40LLbpiqg2Rntkbc1sTPyeTIyubQqT25ytXeJB5gqtTXd2gTZz4wFLWlGrA64ex_jOJaEsYAxwCPb5y-l7t4ti7uKLtF-3l8ktvtv_xJCne_aI23Qb8udktYUKIMJF1Cy78bzzCLLyiQy44tnS31JJJdJoarU_S2y0eQ"/>
+<div class="relative z-20 h-full flex flex-col justify-center px-12 space-y-stack-md">
+<div class="space-y-unit">
+<span class="font-label-sm text-white uppercase tracking-[0.2em]">Exquisite Collection</span>
+<h2 class="font-display-xl text-white max-w-2xl leading-tight">Premium Curtains &amp; Blinds</h2>
+</div>
+<p class="font-body-lg text-white/90 max-w-md">Transform your living space with our curated selection of high-end fabrics and artisanal weaves.</p>
+<div class="pt-4">
+<a href="category.html" class="bg-[#E21B79] text-on-primary-container px-8 py-4 font-label-sm uppercase tracking-widest hover:brightness-110 transition-all shadow-lg inline-block">
+                        Explore Collection
+                    </a>
+</div>
+</div>
+<!-- Carousel Indicators -->
+<div class="absolute bottom-8 left-12 z-20 flex gap-2">
+<div class="w-8 h-1 bg-white rounded-full"></div>
+<div class="w-2 h-1 bg-white/40 rounded-full"></div>
+<div class="w-2 h-1 bg-white/40 rounded-full"></div>
+</div>
+</section>
+<!-- New Arrivals Section -->
+<section class="space-y-stack-md">
+<div class="flex justify-between items-end">
+<div class="space-y-unit">
+<h3 class="font-headline-md text-[#1A237E]">New Arrivals</h3>
+<p class="font-body-md text-secondary">The latest additions to our curated catalog.</p>
+</div>
+<a class="font-label-sm text-[#E21B79] flex items-center gap-1 group" href="category.html">
+                    View All 
+                    <span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+<!-- Bento Grid Arrivals -->
+<div class="grid grid-cols-12 gap-gutter">
+<!-- Large Featured Item -->
+<div class="col-span-12 md:col-span-6 lg:col-span-7 bg-white p-2 rounded-xl shadow-[0_4px_20px_rgba(0,0,0,0.02)] group cursor-pointer overflow-hidden border border-slate-100">
+<div class="relative aspect-[16/10] overflow-hidden rounded-lg">
+<img alt="Belgian Linen" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Close-up detail of textured beige belgian linen curtains with soft morning light filtering through the weave" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBXaLPXhNCf3GnbqbbRabQLsI9jlsikrFBcXieae4Fgr-T3vgyaxUxILZZSm5oAJUcPCYelevvtOK73Qh0lko_HZrKLp81enwnQcMI_w9gs82cGky-6I7QMoYjIQR2Ab9PPc9ifXJ-So5eOxORZMt698KaBU6BWaBuTgIINlHFpYW8L7UjsQ_aWNwNLSXQLcA-uxAnqXzQgOj-v7TOTCHPIhIVwycROLAsJkUIcigNd76gy-_Jr7iJOD4o48OFgV6LPNh3N9Wx_Eg"/>
+<span class="absolute top-4 left-4 bg-[#1A237E] text-white text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full">Limited Edition</span>
+</div>
+<div class="p-6 flex justify-between items-center">
+<div>
+<p class="font-label-sm text-[#E21B79] uppercase tracking-wider mb-1">Fabrics</p>
+<h4 class="font-headline-sm font-semibold text-[#1A237E]">Belgian Linen Sheer</h4>
+</div>
+<div class="text-right">
+<p class="font-body-md text-secondary line-through">₹4,500</p>
+<p class="font-body-lg font-bold text-[#1A237E]">₹3,800</p>
+</div>
+</div>
+</div>
+<!-- Secondary Item 1 -->
+<div class="col-span-12 md:col-span-6 lg:col-span-5 flex flex-col gap-gutter">
+<div class="flex-1 bg-white p-2 rounded-xl shadow-[0_4px_20px_rgba(0,0,0,0.02)] group cursor-pointer border border-slate-100">
+<div class="flex gap-4 h-full">
+<div class="w-1/3 aspect-square overflow-hidden rounded-lg">
+<img alt="Velvet Pillow" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Luxurious deep navy velvet throw pillow resting on a light grey designer armchair with soft studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAMiBD7lUePnHvxkp1qM2be65uICCbsYizVw5qQXv0bls1fhr-2S5RRKglDdbTIEz41ng48TTEF_5kRqia3DHLA9dih31O07SPGkFbVeD4P1csyPkZ9LUsIH0cyMSOpICXXaW558vd71aJ-SEViBvdZDXjgU7YBowxd5YMGiyOMEKfkvmVkPieT09544TWUZmA87NOYme3PZ4DWW2RvtJJ3yhHza_vHjQjDE2REtgd8OW2Z1aG7hG8X8UMOck50Q9l1sACFC7dPxg"/>
+</div>
+<div class="w-2/3 flex flex-col justify-center pr-4">
+<span class="font-label-sm text-secondary uppercase tracking-widest text-[10px]">Accessories</span>
+<h4 class="font-body-lg font-bold text-[#1A237E] mt-1">Midnight Velvet Cushion</h4>
+<p class="font-label-sm text-[#E21B79] mt-2">₹1,200</p>
+</div>
+</div>
+</div>
+<div class="flex-1 bg-white p-2 rounded-xl shadow-[0_4px_20px_rgba(0,0,0,0.02)] group cursor-pointer border border-slate-100">
+<div class="flex gap-4 h-full">
+<div class="w-1/3 aspect-square overflow-hidden rounded-lg">
+<img alt="Wooden Blinds" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Modern dark oak wooden horizontal blinds in a minimalist office setting with sharp shadow patterns on the wall" src="https://lh3.googleusercontent.com/aida-public/AB6AXuASVv38_dIvZvfY9HL0uMfa2OGOTe5C0Jqu5gTYUZH9XGchCgG1_gsvwx7_eMrlga2MAKJKGPf3ji4FJ-IgVioHzhdU1dHEU3JI28uO0mYeGE2tfFz-EDwRW7uDM3GEQvfYqLR0OUuUEL5vssPkU1fMfrufolz07Kb4WrrL_JjIA-4YOfiRcWW5abd4-TKeJmXD27BrIq1ywq6jat49bOlsUXucq5pPrNcbyfOOYiWIqMUikFXbIwtrLnYtCLYMiLZemuwpooWnDA"/>
+</div>
+<div class="w-2/3 flex flex-col justify-center pr-4">
+<span class="font-label-sm text-secondary uppercase tracking-widest text-[10px]">Blinds</span>
+<h4 class="font-body-lg font-bold text-[#1A237E] mt-1">Charcoal Oak Slats</h4>
+<p class="font-label-sm text-[#E21B79] mt-2">₹5,400</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Texture Experience Section -->
+<section class="bg-[#1A237E] rounded-3xl p-12 overflow-hidden relative">
+<div class="absolute right-0 top-0 h-full w-1/2 opacity-20 pointer-events-none">
+<div class="h-full w-full bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-white/40 to-transparent scale-150"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter relative z-10">
+<div class="space-y-stack-md flex flex-col justify-center">
+<h3 class="font-headline-lg text-white">Feel the Fabric,<br/>Digitally.</h3>
+<p class="font-body-md text-white/70 max-w-sm">Experience our unique tactile visualizer. Zoom in to see the thread count and weave patterns of our premium materials.</p>
+<div>
+<a href="visualizer.html" class="bg-white text-[#1A237E] px-6 py-3 font-label-sm rounded-full flex items-center gap-2 hover:bg-[#E21B79] hover:text-white transition-all inline-flex">
+                            Open Visualizer
+                            <span class="material-symbols-outlined" data-icon="view_in_ar">view_in_ar</span>
+</a>
+</div>
+</div>
+<div class="flex justify-center items-center gap-4">
+<!-- Texture Swatches -->
+<div class="w-24 h-24 rounded-full border-4 border-white/20 overflow-hidden shadow-2xl rotate-12 transition-transform hover:rotate-0 cursor-help">
+<img alt="Silk Texture" class="w-full h-full object-cover" data-alt="Macro photography of raw mulberry silk fabric showing fine iridescent threads and luxurious weave texture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDOJostgwbJr1_qC3JpZ2UEcxJf5QnlmqVvbO-g01F6MuKdw1l1Jkps00S7eMLkPAG_tnQEa7ZBER1Q5M-JO02Tgq7r3hZtfSayLgoNNcUPGWCzkTv0m7ogj2kJioal2ytMWLX4s4qzMOLn8LMDs2h1apoZc-lhG8_u0zzQKFispu5Z3txJdqq6lQ9lPFKWda73IlUXG-ojvPrkIZMmT6Oq2b74eJZ321z0rXaN3NTdveX2X9R2oCh1X7TuCW1Lkx0JthcznIORjg"/>
+</div>
+<div class="w-32 h-32 rounded-full border-4 border-white/40 overflow-hidden shadow-2xl -rotate-6 transition-transform hover:rotate-0 cursor-help translate-y-8">
+<img alt="Velvet Texture" class="w-full h-full object-cover" data-alt="Macro view of emerald green crushed velvet fabric with rich shadows and light reflecting off the soft fibers" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC2Tf_wbfS3URbgQYs8-GUaFyiabgZJH3CC8UVbeG32oeIVARVt3zDn-z_UIVxSC4y7o23WN1qFOTt1YQxxEso3ec4s4b9jWo6O7sF7pfPOgeJcw9Ik8jdmqDcwU4lV4G1t_OPNhTkjJMJ4OTTYW52mc2h7pLp34YH1_4-rmf3qqoOWver0p9iO5zygAk58458M_SRm_kjoIZP5iPsg1Ozz8NccXG9qvQxGFOhR2zgl2tmGtxwcTr9bqy5wmwhXyaplHtNGPq8r4w"/>
+</div>
+<div class="w-24 h-24 rounded-full border-4 border-white/20 overflow-hidden shadow-2xl rotate-45 transition-transform hover:rotate-0 cursor-help">
+<img alt="Linen Texture" class="w-full h-full object-cover" data-alt="Macro shot of natural unbleached heavy linen fabric showing coarse rustic fibers and weave density" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDOjclj3AN-J28v4Rb9qIPbEDwxXx78zzIXY4u953Pr8IENSlCOU0YHIsApMlv3H-LdqTkv6S7FjTrzJx-S9NH-uPa0pDKeRpyEZgBm4jrCdRvLG9KWfa9gdOJpKhiK8wzcN6lFmVCNlaugyu9MKh_FM4ld0R10QQ9oRip_8WfqVQJpqYvfdvEFzUQlw2lticbv4USR0d0ANqdLE4rNMyeISrbdvZgwZDrLRGHWT-BRcTq0PiZy3AsLdPjtujvIfFeR2OSQcw7-RA"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Categories Quick Access -->
+<section class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-stack-md">
+<div class="flex flex-col items-center gap-3 p-4 bg-white border border-slate-100 rounded-xl hover:shadow-lg transition-all cursor-pointer group">
+<div class="w-12 h-12 rounded-full bg-slate-50 flex items-center justify-center group-hover:bg-[#E21B79]/10 transition-colors">
+<span class="material-symbols-outlined text-[#1A237E] group-hover:text-[#E21B79]" data-icon="window">window</span>
+</div>
+<span class="font-label-sm text-[#1A237E]">Blinds</span>
+</div>
+<div class="flex flex-col items-center gap-3 p-4 bg-white border border-slate-100 rounded-xl hover:shadow-lg transition-all cursor-pointer group">
+<div class="w-12 h-12 rounded-full bg-slate-50 flex items-center justify-center group-hover:bg-[#E21B79]/10 transition-colors">
+<span class="material-symbols-outlined text-[#1A237E] group-hover:text-[#E21B79]" data-icon="curtains">curtains</span>
+</div>
+<span class="font-label-sm text-[#1A237E]">Curtains</span>
+</div>
+<div class="flex flex-col items-center gap-3 p-4 bg-white border border-slate-100 rounded-xl hover:shadow-lg transition-all cursor-pointer group">
+<div class="w-12 h-12 rounded-full bg-slate-50 flex items-center justify-center group-hover:bg-[#E21B79]/10 transition-colors">
+<span class="material-symbols-outlined text-[#1A237E] group-hover:text-[#E21B79]" data-icon="wallpaper">wallpaper</span>
+</div>
+<span class="font-label-sm text-[#1A237E]">Wallcoverings</span>
+</div>
+<div class="flex flex-col items-center gap-3 p-4 bg-white border border-slate-100 rounded-xl hover:shadow-lg transition-all cursor-pointer group">
+<div class="w-12 h-12 rounded-full bg-slate-50 flex items-center justify-center group-hover:bg-[#E21B79]/10 transition-colors">
+<span class="material-symbols-outlined text-[#1A237E] group-hover:text-[#E21B79]" data-icon="chair">chair</span>
+</div>
+<span class="font-label-sm text-[#1A237E]">Upholstery</span>
+</div>
+<div class="flex flex-col items-center gap-3 p-4 bg-white border border-slate-100 rounded-xl hover:shadow-lg transition-all cursor-pointer group">
+<div class="w-12 h-12 rounded-full bg-slate-50 flex items-center justify-center group-hover:bg-[#E21B79]/10 transition-colors">
+<span class="material-symbols-outlined text-[#1A237E] group-hover:text-[#E21B79]" data-icon="bed">bed</span>
+</div>
+<span class="font-label-sm text-[#1A237E]">Bedding</span>
+</div>
+<div class="flex flex-col items-center gap-3 p-4 bg-white border border-slate-100 rounded-xl hover:shadow-lg transition-all cursor-pointer group">
+<div class="w-12 h-12 rounded-full bg-slate-50 flex items-center justify-center group-hover:bg-[#E21B79]/10 transition-colors">
+<span class="material-symbols-outlined text-[#1A237E] group-hover:text-[#E21B79]" data-icon="more_horiz">more_horiz</span>
+</div>
+<span class="font-label-sm text-[#1A237E]">Others</span>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-2 bg-white/80 backdrop-blur-md dark:bg-slate-950/80 border-t border-slate-100 dark:border-slate-800 shadow-[0_-4px_30px_rgba(0,0,0,0.05)]">
+<a class="flex flex-col items-center justify-center text-[#E21B79] bg-[#E21B79]/5 rounded-xl p-2 px-4 transition-all" href="index.html">
+<span class="material-symbols-outlined" data-icon="home" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-['Manrope'] text-[10px] font-bold uppercase tracking-widest mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#1A237E] dark:text-slate-500 p-2 hover:text-[#E21B79] transition-all" href="category.html">
+<span class="material-symbols-outlined" data-icon="grid_view">grid_view</span>
+<span class="font-['Manrope'] text-[10px] font-bold uppercase tracking-widest mt-1">Categories</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#1A237E] dark:text-slate-500 p-2 hover:text-[#E21B79] transition-all" href="visualizer.html">
+<span class="material-symbols-outlined" data-icon="view_in_ar">view_in_ar</span>
+<span class="font-['Manrope'] text-[10px] font-bold uppercase tracking-widest mt-1">Visualizer</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#1A237E] dark:text-slate-500 p-2 hover:text-[#E21B79] transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-['Manrope'] text-[10px] font-bold uppercase tracking-widest mt-1">Profile</span>
+</a>
+</nav>
+<!-- Floating Action Button - Contextual for Booking Consult -->
+<button class="fixed right-6 bottom-24 z-50 bg-[#1A237E] text-white p-4 rounded-full shadow-2xl hover:bg-[#E21B79] transition-all group">
+<div class="flex items-center gap-2 overflow-hidden max-w-0 group-hover:max-w-xs transition-all duration-500 ease-in-out whitespace-nowrap">
+<span class="font-label-sm pl-2">Book a Design Consultation</span>
+</div>
+<span class="material-symbols-outlined" data-icon="design_services">design_services</span>
+</button>
+<!-- Spacer for bottom nav -->
+<div class="h-32"></div>
+</body></html>

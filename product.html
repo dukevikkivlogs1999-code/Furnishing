@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container": "#eeeef0",
+                    "on-surface": "#1a1c1d",
+                    "outline": "#8e6f77",
+                    "secondary-fixed-dim": "#bfc5e4",
+                    "on-surface-variant": "#5a4047",
+                    "error": "#ba1a1a",
+                    "on-secondary-container": "#5b617d",
+                    "surface-dim": "#d9dadc",
+                    "tertiary-container": "#747474",
+                    "inverse-primary": "#ffb1c7",
+                    "on-background": "#1a1c1d",
+                    "on-tertiary": "#ffffff",
+                    "on-secondary-fixed-variant": "#3f465f",
+                    "on-error-container": "#93000a",
+                    "surface-tint": "#ba0060",
+                    "primary-fixed": "#ffd9e2",
+                    "tertiary-fixed-dim": "#c7c6c6",
+                    "background": "#f9f9fb",
+                    "on-primary-fixed": "#3f001c",
+                    "on-error": "#ffffff",
+                    "on-primary-fixed-variant": "#8e0048",
+                    "surface-container-high": "#e8e8ea",
+                    "secondary-fixed": "#dce1ff",
+                    "inverse-on-surface": "#f0f0f2",
+                    "primary-container": "#e21b79",
+                    "on-secondary-fixed": "#141a32",
+                    "inverse-surface": "#2f3132",
+                    "surface-container-highest": "#e2e2e4",
+                    "on-tertiary-fixed-variant": "#464747",
+                    "surface-bright": "#f9f9fb",
+                    "on-tertiary-container": "#fefcfc",
+                    "surface": "#f9f9fb",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary-container": "#d8defe",
+                    "on-primary-container": "#ffffff",
+                    "on-tertiary-fixed": "#1b1c1c",
+                    "tertiary": "#5c5c5c",
+                    "primary-fixed-dim": "#ffb1c7",
+                    "tertiary-fixed": "#e4e2e2",
+                    "on-primary": "#ffffff",
+                    "on-secondary": "#ffffff",
+                    "surface-variant": "#e2e2e4",
+                    "secondary": "#575d78",
+                    "outline-variant": "#e2bdc6",
+                    "primary": "#b90060",
+                    "error-container": "#ffdad6",
+                    "surface-container-low": "#f3f3f5"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "gutter": "32px",
+                    "margin": "48px",
+                    "stack-md": "24px",
+                    "container-max": "1280px",
+                    "stack-lg": "64px",
+                    "unit": "4px",
+                    "stack-sm": "8px"
+            },
+            "fontFamily": {
+                    "body-md": ["Manrope"],
+                    "headline-lg": ["Manrope"],
+                    "headline-md": ["Manrope"],
+                    "body-lg": ["Manrope"],
+                    "display-xl": ["Manrope"],
+                    "label-sm": ["Manrope"]
+            },
+            "fontSize": {
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "display-xl": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-sm": ["14px", {"lineHeight": "20px", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .texture-swatch {
+            position: relative;
+            overflow: hidden;
+            box-shadow: inset 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md min-h-screen pb-32">
+<!-- Top Navigation Shell -->
+<header class="bg-white dark:bg-slate-950 docked full-width top-0 border-b border-slate-100 dark:border-slate-800 shadow-[0_4px_20px_rgba(26,35,126,0.04)] sticky z-40">
+<div class="flex justify-between items-center w-full px-6 py-4 max-w-7xl mx-auto">
+<div class="flex items-center gap-4">
+<a href="index.html" class="material-symbols-outlined text-[#E21B79] dark:text-[#E21B79]" data-icon="arrow_back">arrow_back</a>
+<span class="text-2xl font-black text-[#1A237E] dark:text-white uppercase tracking-wider">Texture's</span>
+</div>
+<div class="flex items-center gap-6">
+<span class="material-symbols-outlined text-[#1A237E] dark:text-slate-100" data-icon="location_on">location_on</span>
+<span class="material-symbols-outlined text-[#1A237E] dark:text-slate-100" data-icon="shopping_bag">shopping_bag</span>
+</div>
+</div>
+</header>
+<main class="max-w-7xl mx-auto px-margin pt-stack-lg">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<!-- Hero Imagery Bento Grid -->
+<div class="lg:col-span-7 grid grid-cols-2 gap-4">
+<div class="col-span-2 aspect-[4/5] bg-surface-container rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition-shadow">
+<img alt="Premium Linen Curtain" class="w-full h-full object-cover" data-alt="Close-up of high-end floor-to-ceiling linen curtains in a soft beige tone, sunlight filtering through natural fabric textures" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCp-HP3PWeUX5X1RMTyQjWTkZZSrg_Ca3DqoedTQY--K01FH_2D_Ag6_NOlfWUiN-51Fd71nqcwmJH2-VJx8WBz27ZS9_aCXRsH8u6SycMjr640gyFzjFdbPnPP4MSLHkiNrE56E6jBc_tcn1JAQQ4iVcv7fJ14NGTTtzQR5arRozftYaBhwkpBVJA53P02POBAXkjunBHPLEShhpodr62oi4AZ9vHaNpJ2lU70IjukKhgGGgYHVyIsvGUJFVthdpaMElU6eaTlBQ"/>
+</div>
+<div class="aspect-square bg-surface-container rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition-shadow">
+<img alt="Fabric Detail" class="w-full h-full object-cover" data-alt="Macro photography of heavy-weight Belgian linen weave, showing intricate thread patterns and natural fiber details" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAk0TDeCKpy3bOCUrKyKh0d-MLOGwiAtcBRKqnRF5MacSjHfdp5AFlGTwC17ReO6PJJwT6gvzgJpRLfBt2QoXNKXMIHHNSYrGDVKMWnOrp4k5VuZUjAHA6i0bCGhenshrlGAAo8IDvDfDT1Pw1Q6lUcK18wXgQR-H-7MYVcq81zbiyP4SMNtQxNeLdBmfX3danIELBqwjuZkoce8D3K9bgvFjfo10Vi1ke7gOkqjLguNKN8VtZ6LOokgeTEb7VCORFXm5AQ_7W2uQ"/>
+</div>
+<div class="aspect-square bg-surface-container rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition-shadow">
+<img alt="Installation View" class="w-full h-full object-cover" data-alt="Minimalist modern bedroom with tall windows featuring elegant drapes, soft ambient morning light, luxury interior design" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDy4fv9G-qUaYlbXP_jWjyVn2qQSTTl4d4PKVxMpE8mjW0-JCkIui2OAqoKmAJHOhc_DjXbSbT4g1FdzttakLPwQNdNb87Z7SBzTVhRu5SF4lHZrNUvG0APJu7TcRrXUfTNwAnZUpeYE4ZWV3_QzIHcnRBQzTLyOXpgOktPkjCkbix3J6dUXE849appfn5Cf6je744n2qfAEbZRPqGVQb4-P3DFkhjpaFLq1gxM_y1Ky9ZJeLoDOaF3_Ze31ss4_YluMmIjNP4syQ"/>
+</div>
+</div>
+<!-- Product Details Section -->
+<div class="lg:col-span-5 flex flex-col gap-stack-md">
+<div class="flex flex-col gap-2">
+<span class="text-primary font-label-sm tracking-widest uppercase">Signature Collection</span>
+<h1 class="font-headline-lg text-on-surface">The Heirloom Belgian Linen</h1>
+<div class="flex items-center gap-2 mt-2">
+<div class="flex text-[#E21B79]">
+<span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+</div>
+<span class="text-on-surface-variant text-label-sm">(124 Reviews)</span>
+</div>
+</div>
+<div class="py-6 border-y border-outline-variant flex justify-between items-baseline">
+<div class="flex flex-col">
+<span class="text-display-xl font-display-xl text-on-surface">$420.00</span>
+<span class="text-on-surface-variant text-label-sm italic">Starting price per panel</span>
+</div>
+<div class="bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full text-label-sm font-bold">
+                        IN STOCK
+                    </div>
+</div>
+<!-- Texture Selection -->
+<div class="flex flex-col gap-4">
+<h3 class="font-label-sm text-on-surface uppercase tracking-wider">Select Material Texture</h3>
+<div class="flex gap-4">
+<button class="w-16 h-16 rounded-full texture-swatch ring-2 ring-primary ring-offset-2 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Abstract soft beige fabric texture swatch" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC5UlJK5Vz4DFv5Bh1vCEz3gmd93efKZQ0tCW4dmZ-X9Is7Kakr0PzqUGHLwMnlUl0KlpFgfLpYT3lIr7L1n64ugK6ZEoA3ll33NaCanW5vccFQ4srwrxyoXiB1VGCHXTZJ-6jgqbe-xgL7syh4HwpVsVfVaqE_VeJuC5_z3iCXoxUTG6t1C2V8fhShwNQwndu1EuSZVbfoG4AqqWcBypx-dTGTp6oK-AhsH_1v7flfkn2VaZujIo2JbXVDGTRDtDR0903p8kE1qg"/>
+</button>
+<button class="w-16 h-16 rounded-full texture-swatch overflow-hidden opacity-60 hover:opacity-100 transition-opacity">
+<img class="w-full h-full object-cover" data-alt="Dark charcoal grey heavy fabric texture swatch" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxwAUpkScjHbWZBSWH5M513MpD3NcRV4a1SQicZZpJSYRGklXMSXR8fLHXo00canPgGRZqffeniW-TeFx9PYKR_BnK9LgZm-OPso3m-BFzBCWp2JxwQuzdTHKYB0lUo2O3g9OkyTAf0-K56sA0juUUiHtkH4e-d8zskteA9UGeT33JhNSpyqW64QfvNHhbOt-n5WlygDOp137B1D95wb2PBFfXYWZiOnfJz_M7WTkdEeNeqcvFx4l9ou5OMXuMcQbJfGgkGFwQ7w"/>
+</button>
+<button class="w-16 h-16 rounded-full texture-swatch overflow-hidden opacity-60 hover:opacity-100 transition-opacity">
+<img class="w-full h-full object-cover" data-alt="Soft sage green velvet texture swatch" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDrsoRqLgFLFMolPW1FeeHRP0EKNewFqRm__4nnCk65A_4mUxYfi26oAC6ae9ioYEe62HSq0C--gvREKDTVnGFD5tEuX5AIdGLt6S1Eiwc-bOD_QwRyRYw0TXPyJ_NKHfbnCpvQzdsqZIpV494Gmi0cWvDsiSpYBcP4NXe1R9_ckWf2DoqlWNEC4wEFGO4NYI_SyOWpd2wIpzMWzCrSOdOcXE9es5-VgrFbF59nkWCQCLUVWXyVH3-aZjSlaxp3SL2S_ga_0GfuJQ"/>
+</button>
+</div>
+</div>
+<!-- Product Features -->
+<div class="flex flex-col gap-stack-md py-4">
+<div class="flex items-start gap-4">
+<div class="w-10 h-10 bg-surface-container rounded-full flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-secondary" data-icon="eco">eco</span>
+</div>
+<div>
+<p class="font-label-sm text-on-surface">100% Organic Linen</p>
+<p class="text-on-surface-variant text-label-sm">Sustainably sourced from Belgian fields, woven for durability and soft drape.</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-10 h-10 bg-surface-container rounded-full flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-secondary" data-icon="light_mode">light_mode</span>
+</div>
+<div>
+<p class="font-label-sm text-on-surface">Light Filtering</p>
+<p class="text-on-surface-variant text-label-sm">Provides privacy while allowing soft, diffused natural light to fill your space.</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-10 h-10 bg-surface-container rounded-full flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-secondary" data-icon="content_cut">content_cut</span>
+</div>
+<div>
+<p class="font-label-sm text-on-surface">Custom Tailoring Available</p>
+<p class="text-on-surface-variant text-label-sm">Bespoke lengths and pleat styles crafted to your exact window dimensions.</p>
+</div>
+</div>
+</div>
+<!-- Primary Actions -->
+<div class="flex flex-col gap-4 pt-4">
+<button class="bg-primary text-on-primary py-5 rounded-xl font-label-sm uppercase tracking-widest hover:bg-primary/90 transition-all shadow-md active:scale-95">
+                        Add to Project
+                    </button>
+<button class="border border-[#1A237E] text-[#1A237E] py-5 rounded-xl font-label-sm uppercase tracking-widest flex items-center justify-center gap-2 hover:bg-slate-50 transition-all active:scale-95">
+<span class="material-symbols-outlined" data-icon="chat">chat</span>
+                        WhatsApp Inquiry
+                    </button>
+</div>
+</div>
+</div>
+<!-- Material Narrative Section -->
+<section class="mt-stack-lg py-stack-lg border-t border-outline-variant">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter items-center">
+<div class="flex flex-col gap-6">
+<h2 class="font-headline-md text-on-surface">The Belgian Heritage</h2>
+<p class="text-body-lg text-on-surface-variant leading-relaxed">
+                        Our linen isn't just fabric; it's a legacy. Every fiber is harvested with respect for the earth and woven by master artisans in regions where textile craftsmanship has flourished for centuries. The result is a heavy, tactile drape that ages beautifully, becoming softer and more characterful with every year.
+                    </p>
+<div class="flex gap-12">
+<div>
+<p class="text-display-xl text-primary font-display-xl">0%</p>
+<p class="text-label-sm uppercase text-on-surface-variant">Synthetic Content</p>
+</div>
+<div>
+<p class="text-display-xl text-primary font-display-xl">15y</p>
+<p class="text-label-sm uppercase text-on-surface-variant">Durability Rating</p>
+</div>
+</div>
+</div>
+<div class="relative h-[400px] rounded-2xl overflow-hidden shadow-2xl">
+<img alt="Linen Weaving Process" class="w-full h-full object-cover" data-alt="Artisan loom with natural flax fibers, warm studio lighting, focused on the detail of weaving high-quality textile" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAjiM9nEbdm7DOi4yMbfKQ3QsQMixmw342aI4DRPt2i8lUTuoYy_SIPttj_sCKdMA0kYbSnEWrfa7w6ccqmwxvG-PgHo52GzCLdwj7eGHq2rBt3sU9bau3rBh4iGoh2EyxwchEs5xCn_Mcu6oLBEkyZFrdoU0F_ExWFvER6oh2se9gXpIrFzs8m2ditGlMH72vS576lCd-Fe7AU5YqRYHmSHB3nEUz0NQSX9zXFciqL_wfc42opGZZw1RxiCpQKW-8BdrCUjaDwqQ"/>
+</div>
+</div>
+</section>
+<!-- Trust Badges -->
+<section class="grid grid-cols-2 md:grid-cols-4 gap-8 py-stack-lg">
+<div class="flex flex-col items-center text-center gap-2">
+<span class="material-symbols-outlined text-primary text-4xl" data-icon="verified">verified</span>
+<p class="font-label-sm uppercase tracking-tighter">Authentic Origin</p>
+</div>
+<div class="flex flex-col items-center text-center gap-2">
+<span class="material-symbols-outlined text-primary text-4xl" data-icon="local_shipping">local_shipping</span>
+<p class="font-label-sm uppercase tracking-tighter">White Glove Delivery</p>
+</div>
+<div class="flex flex-col items-center text-center gap-2">
+<span class="material-symbols-outlined text-primary text-4xl" data-icon="design_services">design_services</span>
+<p class="font-label-sm uppercase tracking-tighter">Free Swatch Kit</p>
+</div>
+<div class="flex flex-col items-center text-center gap-2">
+<span class="material-symbols-outlined text-primary text-4xl" data-icon="workspace_premium">workspace_premium</span>
+<p class="font-label-sm uppercase tracking-tighter">Lifetime Support</p>
+</div>
+</section>
+</main>
+<!-- Sticky Bottom CTA -->
+<div class="fixed bottom-0 left-0 w-full z-50 bg-white/80 backdrop-blur-md border-t border-slate-100 p-4 lg:px-6">
+<div class="max-w-7xl mx-auto flex items-center justify-between gap-4">
+<div class="hidden md:flex flex-col">
+<span class="text-on-surface font-headline-md leading-none">$420.00</span>
+<span class="text-on-surface-variant text-label-sm uppercase">Per Panel</span>
+</div>
+<button class="flex-1 lg:flex-none lg:w-[400px] bg-[#1A237E] text-white py-5 rounded-full font-label-sm uppercase tracking-widest flex items-center justify-center gap-3 shadow-xl hover:shadow-[#1A237E]/20 transition-all active:scale-95">
+<span class="material-symbols-outlined" data-icon="calendar_month">calendar_month</span>
+                Book a Free Consultation
+            </button>
+</div>
+</div>
+</body></html>
